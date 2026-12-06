@@ -1,0 +1,214 @@
+{
+  "type": "FeatureCollection",
+  "name": "Ключевые объекты Новосибирска - проверка 05.12.2026",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "station",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.8960489,
+          55.0357515
+        ]
+      },
+      "properties": {
+        "order": 1,
+        "name": "Новосибирск-Главный",
+        "year": "1939",
+        "description": "Главные железнодорожные ворота города. Современное здание открыто 25 января 1939 года. Монументальный центральный объем напоминает триумфальную арку.",
+        "source": "https://novo-sibirsk.ru/about/for-visitors/attractions/758/",
+        "osm": "way/25643412",
+        "accuracy": "Положение, длина основного объема и ориентация по метрическому контуру OSM. Фасадные детали интерпретированы.",
+        "photo": {
+          "id": "station",
+          "path": "/assets/station.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Novosibirsk_Glavny_Station_07-2016_img1.jpg",
+          "author": "A.Savin",
+          "license": "FAL",
+          "licenseUrl": "http://artlibre.org/licence/lal/en",
+          "photoDate": "2016-07-23",
+          "bytes": 214526,
+          "file": "File:Novosibirsk Glavny Station 07-2016 img1.jpg"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "opera",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.92451613,
+          55.03039686
+        ]
+      },
+      "properties": {
+        "order": 2,
+        "name": "Театр оперы и балета",
+        "year": "1945",
+        "description": "Знаменитый купол диаметром около 60 метров венчает театральный комплекс на площади Ленина. Первый спектакль состоялся 12 мая 1945 года.",
+        "source": "https://85.nso.ru/stroitelstvo-teatra/",
+        "osm": "way/25642973",
+        "accuracy": "Контур первого объема из OSM. Центр ротонды рассчитан по дуге контура, поворот по прямой главного фасада. Купол 60 м по опубликованным данным; фасадные детали интерпретированы.",
+        "photo": {
+          "id": "opera",
+          "path": "/assets/opera.jpg",
+          "file": "Колонада._Государственный_академический_театр_оперы_и_балета._Новосибирск._Ноябрь_2015_-_panoramio.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BB%D0%BE%D0%BD%D0%B0%D0%B4%D0%B0._%D0%93%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B0%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%82%D0%B5%D0%B0%D1%82%D1%80_%D0%BE%D0%BF%D0%B5%D1%80%D1%8B_%D0%B8_%D0%B1%D0%B0%D0%BB%D0%B5%D1%82%D0%B0._%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D0%B8%D0%B1%D0%B8%D1%80%D1%81%D0%BA._%D0%9D%D0%BE%D1%8F%D0%B1%D1%80%D1%8C_2015_-_panoramio.jpg",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/%D0%9A%D0%BE%D0%BB%D0%BE%D0%BD%D0%B0%D0%B4%D0%B0._%D0%93%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B0%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%82%D0%B5%D0%B0%D1%82%D1%80_%D0%BE%D0%BF%D0%B5%D1%80%D1%8B_%D0%B8_%D0%B1%D0%B0%D0%BB%D0%B5%D1%82%D0%B0._%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D0%B8%D0%B1%D0%B8%D1%80%D1%81%D0%BA._%D0%9D%D0%BE%D1%8F%D0%B1%D1%80%D1%8C_2015_-_panoramio.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "author": "Vadim Indeikin",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "photoDate": "Taken on 11 November 2015",
+          "coordinates": [
+            {
+              "lat": 55.03055556,
+              "lon": 82.92444444,
+              "primary": "",
+              "globe": "earth"
+            }
+          ],
+          "bytes": 115926
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "chapel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.9214558,
+          55.0265202
+        ]
+      },
+      "properties": {
+        "order": 3,
+        "name": "Часовня Николая Чудотворца",
+        "year": "1993",
+        "description": "Белая часовня на Красном проспекте восстановлена к столетию Новосибирска. Ее образ обращается к древней новгородской архитектуре.",
+        "source": "https://novo-sibirsk.ru/about/for-visitors/attractions/759/",
+        "osm": "way/25657846",
+        "accuracy": "Упрощенная архитектурная модель; декоративные детали приблизительные.",
+        "photo": {
+          "id": "chapel",
+          "path": "/assets/chapel.jpg",
+          "file": "Nicholi_Chapel_in_Novosibirsk.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Nicholi_Chapel_in_Novosibirsk.jpg",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Nicholi_Chapel_in_Novosibirsk.jpg/960px-Nicholi_Chapel_in_Novosibirsk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "author": "Brian Jeffery Beggerly",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "photoDate": "2008-11-08 16:57:10",
+          "coordinates": [],
+          "bytes": 188698
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cathedral",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.9225082,
+          55.0195398
+        ]
+      },
+      "properties": {
+        "order": 4,
+        "name": "Собор Александра Невского",
+        "year": "1899",
+        "description": "Один из ранних каменных храмов города, построенный в 1896-1899 годах. Краснокирпичные фасады и золотой купол определяют его узнаваемый силуэт.",
+        "source": "https://novosibirsk-history.ru/projects/obekty/sobor_aleksandra_nevskogo_sobor_vo_imya_svyatogo_blagovernogo_knyazya_aleksandra_nevskogo/",
+        "osm": "way/29412252",
+        "accuracy": "Архитектурная интерпретация по фотографиям. Не обмерная модель.",
+        "photo": {
+          "id": "cathedral",
+          "path": "/assets/cathedral.jpg",
+          "file": "Novosibirsk_ANevsky_Cathedral_07-2016_img1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Novosibirsk_ANevsky_Cathedral_07-2016_img1.jpg",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Novosibirsk_ANevsky_Cathedral_07-2016_img1.jpg/960px-Novosibirsk_ANevsky_Cathedral_07-2016_img1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "author": "A.Savin",
+          "license": "FAL",
+          "licenseUrl": "http://artlibre.org/licence/lal/en",
+          "photoDate": "2016-07-23",
+          "coordinates": [
+            {
+              "lat": 55.01944444,
+              "lon": 82.9225,
+              "primary": "",
+              "globe": "earth"
+            }
+          ],
+          "bytes": 280291
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bridge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.9628286,
+          54.9749923
+        ]
+      },
+      "properties": {
+        "order": 5,
+        "name": "Бугринский мост",
+        "year": "2014",
+        "description": "Красная сетчатая арка соединяет берега Оби. Центральный пролет имеет длину 380 метров, высота стрелы арки - 70 метров. Мост открыт в 2014 году.",
+        "source": "https://www.transmost.ru/news/otkryt-bugrinskij-most-cherez-ob-v-novosibirske/",
+        "osm": "way/71504524",
+        "accuracy": "Пролет и высота арки по проектным данным. Опоры и подходы упрощены.",
+        "photo": {
+          "id": "bridge",
+          "path": "/assets/bridge.jpg",
+          "file": "Бургинский_мост_с_воздуха.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D1%80%D0%B3%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_%D1%81_%D0%B2%D0%BE%D0%B7%D0%B4%D1%83%D1%85%D0%B0.jpg",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D1%80%D0%B3%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_%D1%81_%D0%B2%D0%BE%D0%B7%D0%B4%D1%83%D1%85%D0%B0.jpg/960px-%D0%91%D1%83%D1%80%D0%B3%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_%D1%81_%D0%B2%D0%BE%D0%B7%D0%B4%D1%83%D1%85%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "author": "Alexey Salmin",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "photoDate": "2015-07-05",
+          "coordinates": [],
+          "bytes": 163656
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "akadempark",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.1111615,
+          54.8579635
+        ]
+      },
+      "properties": {
+        "order": 6,
+        "name": "Академпарк",
+        "year": "2012",
+        "description": "Две наклонные башни - архитектурный символ технопарка Академгородка. Между корпусами проходит высокая соединительная галерея.",
+        "source": "https://kanura.pro/Technopark",
+        "osm": "way/91577349 + way/91577351",
+        "accuracy": "Основания и поворот по OSM. 14 этажей и галерея на 13 этаже подтверждены архитектором. Наклон 19 м на 56 м высоты оценен по фото, не по обмерам.",
+        "photo": {
+          "id": "akadempark",
+          "path": "/assets/akadempark.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Technopark.jpg",
+          "author": "De Arso",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "photoDate": "2023-05-01",
+          "bytes": 209120,
+          "file": "File:Technopark.jpg"
+        }
+      }
+    }
+  ]
+}

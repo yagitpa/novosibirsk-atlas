@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+ <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="theme-color" content="#162b32"><title>Новосибирск - живой атлас</title>
+ <link rel="stylesheet" href="/assets/display.css"><link rel="stylesheet" href="/assets/body.css">
+</head>
+<body>
+ <main id="atlas" aria-label="Интерактивный трехмерный атлас Новосибирска">
+  <canvas id="scene" aria-label="3D карта города. Используйте мышь для свободного осмотра"></canvas>
+  <div class="vignette" aria-hidden="true"></div>
+  <header class="masthead">
+   <div class="edition"><span class="diamond">◆</span> ЖИВОЙ АТЛАС <span class="edition-line"></span> СИБИРЬ / 2026</div>
+   <h1>Новосибирск</h1><p>Город, рожденный на берегах Оби</p>
+  </header>
+  <aside class="tools" aria-label="Настройки карты">
+   <button id="info" title="Источники и точность">О карте</button>
+   <button id="sound" aria-pressed="false">Звук выкл.</button>
+   <button id="fullscreen" title="Полный экран" aria-label="Полный экран">⛶</button>
+  </aside>
+  <div id="compass" class="compass" aria-label="Направление на север"><span>С</span><i>✧</i><small>55° N / 83° E</small></div>
+  <nav class="journey" aria-label="Достопримечательности"><div class="journey-heading">Маршрут путешествия</div><div id="stops"></div><button class="overview-link" id="overview">Вся карта</button></nav>
+  <section id="facts" class="fact-panel" aria-live="polite"><div class="fact-rule"></div><span id="fact-kicker"></span><h2 id="fact-title"></h2><p id="fact-text"></p><a id="fact-source" target="_blank" rel="noreferrer">Источник</a><div id="fact-dots" aria-hidden="true"></div></section>
+  <section id="landmark-card" class="landmark-card" aria-label="Справка о достопримечательности" hidden>
+   <div class="photo-frame"><img id="landmark-photo" alt=""><span id="landmark-year"></span></div>
+   <div class="card-copy"><div id="landmark-type" class="card-kicker"></div><h2 id="landmark-title"></h2><p id="landmark-description"></p><div class="card-links"><a id="landmark-source" target="_blank" rel="noreferrer">О месте</a><a id="photo-source" target="_blank" rel="noreferrer">Фото и лицензия</a></div><small id="photo-date"></small></div>
+  </section>
+  <div class="map-labels" id="labels" aria-hidden="true"></div>
+  <section class="transport" aria-label="Управление пролетом">
+   <div class="transport-top"><span id="chapter-name">Панорама города</span><span id="clock">00:00 / 03:06</span></div>
+   <label class="sr-only" for="timeline">Положение в ролике</label><input id="timeline" type="range" min="0" max="186" value="0" step=".1">
+   <div class="transport-actions"><button id="play" class="primary">Начать путешествие <span>▶</span></button><button id="reset" aria-label="В начало" title="В начало">↺</button><button id="free" aria-pressed="false">Свободный обзор</button><span class="transport-separator"></span><label class="quality-label"><span class="sr-only">Качество</span><select id="quality" aria-label="Качество графики"><option value="high">Высокое качество</option><option value="ultra">Ультра</option><option value="low">Быстрый режим</option></select></label><button id="capture">Кадр</button><button id="record">Записать</button></div>
+  </section>
+  <footer class="map-credit"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">© OpenStreetMap</a><span>·</span><span>Основа: 01.12.2026</span><span class="model-note">· Художественная 3D реконструкция</span></footer>
+  <div class="signature">создано для канала Пальчиков | Промпт-инженер</div>
+  <div id="loading" class="loading"><div class="loading-emblem">Н</div><h2>Берега большой истории</h2><p id="loading-status">Загружаем векторную карту</p><div class="loading-track"><i></i></div></div>
+  <div id="toast" role="status"></div>
+ </main>
+ <dialog id="about"><button class="close-dialog" aria-label="Закрыть">×</button><span class="card-kicker">ОБ ЭТОМ АТЛАСЕ</span><h2>География и воображение</h2><p>Улицы, контуры зданий, вода и зеленые зоны взяты из OpenStreetMap. Региональная выгрузка OsmAnd датирована 1 декабря 2026 года. Карта включает Новосибирск, Академгородок и ближайшие окрестности.</p><dl><dt>Векторная основа</dt><dd id="data-count">Подготовка данных</dd><dt>Архитектура</dt><dd>Достопримечательности - авторские интерпретации по фотографиям и описаниям. Это не фотограмметрия. Высоты обычных зданий без тегов OSM оценены; рельеф схематический.</dd><dt>Фотографии</dt><dd>Wikimedia Commons, разные годы съемки. Автор, исходный файл и лицензия доступны в каждой карточке.</dd><dt>Визуальный язык</dt><dd>Диорама в эстетике Civilization VII. Открытые шрифты Cormorant Garamond и Manrope; игровые файлы не используются. Летний свет выбран художественно.</dd><dt>Звук</dt><dd>Оригинальная генеративная музыка: мягкие струнные тембры, колокольные обертоны, ветер и речной шум. Включается по нажатию.</dd></dl><div class="download-links"><a href="%BASE_URL%map/novosibirsk-full.svg" download>Скачать карту SVG</a><a href="%BASE_URL%map/key-objects-2026.svg" download>Карта объектов SVG</a><a href="%BASE_URL%map/ANALYSIS.md" target="_blank">Анализ и источники</a></div><p class="dialog-note">Обновление базы не подтверждает состояние каждого объекта в день просмотра. Транспорт и птицы показывают художественную анимацию, а не движение в реальном времени.</p></dialog>
+ <script type="module" src="/src/main.js"></script>
+</body></html>

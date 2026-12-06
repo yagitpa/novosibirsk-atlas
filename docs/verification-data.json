@@ -1,0 +1,43 @@
+{
+  "checkedAt": "2026-12-06T05:04:30.504Z",
+  "tourDurationSeconds": 186,
+  "chapters": 15,
+  "allCameraSamplesFinite": true,
+  "cameraContinuous": true,
+  "returnsToOverview": true,
+  "photosWithCredit": 6,
+  "modelBoundsMeters": {
+    "station": [
+      96,
+      34,
+      157
+    ],
+    "opera": [
+      191,
+      35,
+      140
+    ],
+    "chapel": [
+      11,
+      19,
+      15
+    ],
+    "cathedral": [
+      49,
+      37,
+      37
+    ],
+    "bridge": [
+      939,
+      95,
+      632
+    ],
+    "akadempark": [
+      130,
+      56,
+      74
+    ]
+  },
+  "stationAxisErrorDegrees": 0.3892680458637912,
+  "signature": "создано для канала Пальчиков | Промпт-инженер"
+}

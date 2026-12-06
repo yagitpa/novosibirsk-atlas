@@ -1,0 +1,7 @@
+id;name;longitude;latitude;source;osm
+station;Новосибирск-Главный;82.8960489;55.0357515;https://novo-sibirsk.ru/about/for-visitors/attractions/758/;way/25643412
+opera;Театр оперы и балета;82.92451613;55.03039686;https://85.nso.ru/stroitelstvo-teatra/;way/25642973
+chapel;Часовня Николая Чудотворца;82.9214558;55.0265202;https://novo-sibirsk.ru/about/for-visitors/attractions/759/;way/25657846
+cathedral;Собор Александра Невского;82.9225082;55.0195398;https://novosibirsk-history.ru/projects/obekty/sobor_aleksandra_nevskogo_sobor_vo_imya_svyatogo_blagovernogo_knyazya_aleksandra_nevskogo/;way/29412252
+bridge;Бугринский мост;82.9628286;54.9749923;https://www.transmost.ru/news/otkryt-bugrinskij-most-cherez-ob-v-novosibirske/;way/71504524
+akadempark;Академпарк;83.1111615;54.8579635;https://kanura.pro/Technopark;way/91577349 + way/91577351

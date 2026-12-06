@@ -1,0 +1,9 @@
+{
+  "name": "novosibirsk-living-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"dev": "vite --host 127.0.0.1", "build": "vite build", "preview": "vite preview --host 127.0.0.1", "data": "python scripts/prepare-map.py && python scripts/refine-surfaces.py && node scripts/package-maps.mjs", "check": "node scripts/check.mjs"},
+  "dependencies": {"three": "0.181.2"},
+  "devDependencies": {"vite": "7.2.2", "osmtogeojson": "3.0.0-beta.5"}
+}

@@ -1,0 +1,27 @@
+{
+  "features": 221993,
+  "layers": {
+    "poi": 635,
+    "river": 218,
+    "road": 69298,
+    "rail": 1978,
+    "green": 9358,
+    "building": 139887,
+    "water": 619
+  },
+  "demoFeatures": 67228,
+  "poiFeatures": 802,
+  "geometryErrors": 0,
+  "bbox": [
+    82.7,
+    54.73,
+    83.22,
+    55.22
+  ],
+  "svgPixels": [
+    12000,
+    19705
+  ],
+  "projection": "Local equirectangular at 54.98 N; original GeoJSON WGS84",
+  "buildingHeightTagged": 25311
+}

@@ -1,0 +1,19 @@
+{
+  "source": "https://builder.osmand.net/osm-extract/russia_novosibirsk_asia/russia_novosibirsk_asia.pbf",
+  "lastModified": "Tue, 01 Dec 2026 00:00:00 GMT",
+  "downloadedAt": "2026-12-05T12:06:15.056917+00:00",
+  "requestedAsOf": "2026-12-05",
+  "license": "ODbL 1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "bbox": [
+    82.7,
+    54.73,
+    83.22,
+    55.22
+  ],
+  "bytes": 72776408,
+  "sha256": "2fc01a9531ddb0f0dbe94b8a720db67adf675ed08733d45d938185c3cc11217a",
+  "databaseTimestamp": null,
+  "generator": "osmium/1.18.0",
+  "dataDateNote": "Дата файла: 1 декабря 2026; дата отдельного объекта может быть старше."
+}
